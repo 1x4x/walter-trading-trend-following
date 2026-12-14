@@ -1,0 +1,8 @@
+bin/
+obj/
+App/
+data/
+*.user
+.vs/
+preview.png
+*.zip
