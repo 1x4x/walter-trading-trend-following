@@ -1,0 +1,1 @@
+# walter-trading-trend-following
